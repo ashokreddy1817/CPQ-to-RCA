@@ -1,0 +1,22 @@
+migration:
+  batch_size: 200
+  api_version: "59.0"
+  dry_run: false
+  resume: false
+  scope:
+    - products_and_pricing
+    - quotes_and_quote_lines
+    - orders_and_order_items
+    - subscriptions_and_assets
+
+logging:
+  log_dir: logs
+  level: INFO
+
+# ── Org aliases ──────────────────────────────────────────────────────────────
+# Run:  sf org login web --alias cpq_source_org
+#       sf org login web --alias rca_target_org
+# Then update these aliases to match your orgs.
+orgs:
+  source_alias: cpq_source_org
+  target_alias: rca_target_org

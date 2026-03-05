@@ -1,0 +1,10 @@
+data/raw/
+data/transformed/
+data/failed/
+data/success/
+data/id_map*.json
+data/bulk_jobs.json
+logs/
+__pycache__/
+*.pyc
+.env
